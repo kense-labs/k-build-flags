@@ -1,7 +1,7 @@
 namespace build_flags;
 
 import std;
-import .internal.core;
+import .internal.build_flags_core;
 
 struct NormFlags {
     ok:          bool = false,
@@ -23,7 +23,7 @@ fn normalize_flags(f0: const u8[:], f1: const u8[:]) -> NormFlags {
     for k in 0..2 {
         let f = if k == 0 { f0 } else { f1 };
         if f.len == 0 { continue; }
-        if !core::is_valid_flag(f) {
+        if !build_flags_core::is_valid_flag(f) {
             return NormFlags { ok: false, rc: 1, .. };
         }
         if f.len == 2 && f[1] == 79 {

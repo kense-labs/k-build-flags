@@ -1,4 +1,4 @@
-namespace core;
+namespace build_flags_core;
 
 import std;
 
