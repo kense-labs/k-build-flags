@@ -1,6 +1,6 @@
 package {
     name = "build_flags"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K0892 K 编译参数规范化 (开发与运维 / 构建与包管理)"

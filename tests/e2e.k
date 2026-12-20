@@ -11,5 +11,8 @@ fn main() {
 
     let e2 = build_flags::normalize_flags("-D;rm", "");
     assert(!e2.ok && e2.rc == 1);
+    assert(build_flags::flags_diagnostic(99) == "unknown_error");
+    let e3 = build_flags::normalize_flags("-O9", "");
+    assert(!e3.ok && e3.rc == 2);
     print("E2E OK");
 }
