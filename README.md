@@ -1,6 +1,6 @@
 # k-build-flags
 
-K0892 · 编译参数规范化 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0892 · 编译参数规范化 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 编译参数规范化器，校验参数前缀（-O/-D/-W/-I）、按最后出现优先解析优化级别并拒绝含空白注入或空参数。
 
@@ -11,7 +11,7 @@ K0892 · 编译参数规范化 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import build_flags;`：
 
 ```sh
-k add kense-labs/k-build-flags --version "^0.1.0"
+k add kense-labs/k-build-flags --version "^0.1.1"
 k lock
 k audit
 ```
