@@ -2,7 +2,7 @@ namespace build_flags_core;
 
 import std;
 
-fn is_valid_flag(f: const u8[:]) -> bool {
+inline fn is_valid_flag(f: const u8[:]) -> bool {
     if f.len < 2 || f[0] != 45 { return false; }
     for i in 0..f.len {
         if f[i] == 32 || f[i] == 59 || f[i] == 10 { return false; }

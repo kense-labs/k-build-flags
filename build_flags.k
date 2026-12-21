@@ -10,14 +10,14 @@ struct NormFlags {
     valid_count: i64  = 0,
 }
 
-fn flags_diagnostic(rc: i64) -> const u8[:] {
+inline fn flags_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_or_unsafe_flag"; }
     if rc == 2 { return "invalid_opt_level_flag"; }
     return "unknown_error";
 }
 
-fn normalize_flags(f0: const u8[:], f1: const u8[:]) -> NormFlags {
+inline fn normalize_flags(f0: const u8[:], f1: const u8[:]) -> NormFlags {
     var opt: i64 = 0;
     var cnt: i64 = 0;
     for k in 0..2 {
